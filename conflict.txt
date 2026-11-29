@@ -1,2 +1,0 @@
-Learning Git branches
-This is also my first feature branch.
